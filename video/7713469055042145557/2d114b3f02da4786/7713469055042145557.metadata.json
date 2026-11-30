@@ -1,0 +1,509 @@
+{
+  "id": "7713469055042145557",
+  "desc": "ترميم المسارات المقطوعة بدون تبديل البورد 🔧 شرح عملي لفنيي الصيانة. #ترميم_المسارات #صيانة_موبايل #هاردوير #Revaro #MobileRepair",
+  "createTime": "1795931973",
+  "scheduleTime": 0,
+  "video": {
+    "id": "7713469055042145557",
+    "height": 1024,
+    "width": 576,
+    "duration": 56,
+    "ratio": "540p",
+    "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/osBSAv5CxFgdVE7DIrEDl0fGIKhFg8geBULx4R~tplv-tiktokx-origin.image?dr=9636&x-expires=1796230800&x-signature=FmVdTGafhDbYNV5Wfi5F06IVu6w%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+    "originCover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o4u6AFGFNgWgLAj5foeCjrjmpKkAf3IDAIDYog~tplv-tiktokx-origin.image?dr=9636&x-expires=1796230800&x-signature=cfmkiAzcw%2F9kUBNbmXYaPLnZddg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+    "dynamicCover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/osrhUjLVxB5I7AFRlB4Ie0iBvCEggLfIE8vDEG~tplv-tiktokx-origin.image?dr=9636&x-expires=1796230800&x-signature=zgbt25q8HmwdOMoQXnz6%2B%2BRR9Q8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+    "playAddr": "https://v16-webapp-prime.us.tiktok.com/video/tos/alisg/tos-alisg-pve-0037c001/oYV4LxDxIFA8ESBCGQEUJvEDBl7qfRgLre1Ig5/?a=1988&bti=ODszNWYuMDE6&&bt=456&ft=aEeq8qT0mIoPD123wCWS3wUCmJAbMeF~O5&mime_type=video_mp4&rc=ZWc0O2RnOTo0ZGZoOmhnPEBpM3M2aWw5cmZ1ZjMzODczNEAwNmAwNi5fNjAxMV5hNi1fYSMwZWhpMmRjcjJhLS1kMTFzcw%3D%3D&expire=1796234385&l=20261130175848547AFE3E83816E145B99&ply_type=2&policy=2&signature=85b3902fcd0f9e1646426057b5a794d9&tk=tt_chain_token&btag=e00088000",
+    "downloadAddr": "https://v16-webapp-prime.us.tiktok.com/video/tos/alisg/tos-alisg-pve-0037c001/o8hQ5BfEwgCtrxGUVEB8R4A0GeIFFgEKDlI7GM/?a=1988&bti=ODszNWYuMDE6&&bt=835&ft=aEeq8qT0mIoPD123wCWS3wUCmJAbMeF~O5&mime_type=video_mp4&rc=aTczNTM1NzxpNDM6M2k1ZUBpM3M2aWw5cmZ1ZjMzODczNEA0MDAyMGA2NmAxL2JjYV5gYSMwZWhpMmRjcjJhLS1kMTFzcw%3D%3D&expire=1796234385&l=20261130175848547AFE3E83816E145B99&ply_type=2&policy=2&signature=42761d86eb43018e9d13444633bbafcc&tk=tt_chain_token&btag=e00088000",
+    "shareCover": [
+      ""
+    ],
+    "reflowCover": "",
+    "bitrate": 467475,
+    "encodedType": "normal",
+    "format": "mp4",
+    "videoQuality": "lower",
+    "encodeUserTag": "",
+    "codecType": "h264",
+    "definition": "540p",
+    "subtitleInfos": [
+      {
+        "UrlExpire": "1796234385",
+        "Size": "2292",
+        "LanguageID": "34",
+        "LanguageCodeName": "ara-SA",
+        "Url": "https://v16m-webapp.tiktokcdn-us.com/6e3d54743289284558f54278bc62d31e/6b105c91/video/tos/alisg/tos-alisg-pv-0037/9be4793f6e314b56a9cedae030b5ae2c/?a=1988&bti=ODszNWYuMDE6&&bt=4051&ft=aEKq_qT0mIoPD123wCWS3wUCmJAbMeF~O5&mime_type=video_mp4&rc=M3M2aWw5cmZ1ZjMzODczNEBpM3M2aWw5cmZ1ZjMzODczNEAwZWhpMmRjcjJhLS1kMTFzYSMwZWhpMmRjcjJhLS1kMTFzcw%3D%3D&l=20261130175848547AFE3E83816E145B99&btag=e00048000",
+        "Format": "webvtt",
+        "Version": "1:whisper_lid",
+        "Source": "ASR"
+      }
+    ],
+    "zoomCover": {
+      "240": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/osBSAv5CxFgdVE7DIrEDl0fGIKhFg8geBULx4R~tplv-photomode-zoomcover:240:240.jpeg?dr=9616&x-expires=1796230800&x-signature=gK%2F6BkOk6UuvY52qsGdjXVVvfko%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8&ftpl=1",
+      "480": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/osBSAv5CxFgdVE7DIrEDl0fGIKhFg8geBULx4R~tplv-photomode-zoomcover:480:480.jpeg?dr=9616&x-expires=1796230800&x-signature=YexgIrkssSAZ5jIP%2Fi2HEMsWWb0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8&ftpl=1",
+      "720": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/osBSAv5CxFgdVE7DIrEDl0fGIKhFg8geBULx4R~tplv-photomode-zoomcover:720:720.jpeg?dr=9616&x-expires=1796230800&x-signature=XXXp2tzzOkdDglV7X9tYuxOLF%2BQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8&ftpl=1",
+      "960": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/osBSAv5CxFgdVE7DIrEDl0fGIKhFg8geBULx4R~tplv-photomode-zoomcover:960:960.jpeg?dr=9616&x-expires=1796230800&x-signature=BlOKB51PjKCElNeoy5MqYSoQU1o%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8&ftpl=1"
+    },
+    "volumeInfo": {
+      "Loudness": -22.4,
+      "Peak": 0.54954
+    },
+    "bitrateInfo": [
+      {
+        "Bitrate": 467475,
+        "QualityType": 24,
+        "BitrateFPS": 30,
+        "GearName": "lower_540_0",
+        "PlayAddr": {
+          "DataSize": "3295699",
+          "Width": 576,
+          "Height": 1024,
+          "Uri": "v14044g50000dc5rucfog65ilfk3hp30",
+          "UrlList": [
+            "https://v16-webapp-prime.us.tiktok.com/video/tos/alisg/tos-alisg-pve-0037c001/oYV4LxDxIFA8ESBCGQEUJvEDBl7qfRgLre1Ig5/?a=1988&bti=ODszNWYuMDE6&&bt=456&ft=aEeq8qT0mIoPD123wCWS3wUCmJAbMeF~O5&mime_type=video_mp4&rc=ZWc0O2RnOTo0ZGZoOmhnPEBpM3M2aWw5cmZ1ZjMzODczNEAwNmAwNi5fNjAxMV5hNi1fYSMwZWhpMmRjcjJhLS1kMTFzcw%3D%3D&expire=1796234385&l=20261130175848547AFE3E83816E145B99&ply_type=2&policy=2&signature=85b3902fcd0f9e1646426057b5a794d9&tk=tt_chain_token&btag=e00088000",
+            "https://v19-webapp-prime.us.tiktok.com/video/tos/alisg/tos-alisg-pve-0037c001/oYV4LxDxIFA8ESBCGQEUJvEDBl7qfRgLre1Ig5/?a=1988&bti=ODszNWYuMDE6&&bt=456&ft=aEeq8qT0mIoPD123wCWS3wUCmJAbMeF~O5&mime_type=video_mp4&rc=ZWc0O2RnOTo0ZGZoOmhnPEBpM3M2aWw5cmZ1ZjMzODczNEAwNmAwNi5fNjAxMV5hNi1fYSMwZWhpMmRjcjJhLS1kMTFzcw%3D%3D&expire=1796234385&l=20261130175848547AFE3E83816E145B99&ply_type=2&policy=2&signature=85b3902fcd0f9e1646426057b5a794d9&tk=tt_chain_token&btag=e00088000",
+            "https://www.tiktok.com/aweme/v1/play/?faid=1988&file_id=b90d9ed7ae4c4a3197b61d9a38c19d3b&is_play_url=1&item_id=7713469055042145557&line=0&ply_type=2&pt=dGlrdG9rLndlYmFyY2guZ2F0ZXdheSYvQHJldmFyb3RlY2gvdmlkZW8vNzcxMzQ2OTA1NTA0MjE0NTU1NyYyMDI2MTEzMDE3NTg0ODU0N0FGRTNFODM4MTZFMTQ1Qjk5JjE3OTYwNjE1MjkmNjFhMmJiNzViNDZj&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLmU5ZmY3MmM0OGQyZTk3M2EyOTkyZDUxMDFlY2FiOGFj&tk=tt_chain_token&video_id=v14044g50000dc5rucfog65ilfk3hp30"
+          ],
+          "UrlKey": "v14044g50000dc5rucfog65ilfk3hp30_h264_540p_467475",
+          "FileHash": "f0c13c6c1aba0136c67dca77e3953ce5",
+          "FileCs": "c:0-47343-aaf2"
+        },
+        "CodecType": "h264",
+        "MVMAF": "{\"v2.0\": {\"srv1\": {\"v1080\": 89.034, \"v960\": 91.387, \"v864\": 93.755, \"v720\": 95.338}, \"ori\": {\"v1080\": 74.916, \"v960\": 79.77, \"v864\": 82.833, \"v720\": 86.18}}}",
+        "Format": "mp4",
+        "VideoExtra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 128831}, {\\\"time\\\": 2, \\\"offset\\\": 177472}, {\\\"time\\\": 3, \\\"offset\\\": 221735}, {\\\"time\\\": 4, \\\"offset\\\": 274077}, {\\\"time\\\": 5, \\\"offset\\\": 325268}, {\\\"time\\\": 10, \\\"offset\\\": 533560}]\",\"mvmaf\":\"{\\\"v2.0\\\": {\\\"srv1\\\": {\\\"v1080\\\": 89.034, \\\"v960\\\": 91.387, \\\"v864\\\": 93.755, \\\"v720\\\": 95.338}, \\\"ori\\\": {\\\"v1080\\\": 74.916, \\\"v960\\\": 79.77, \\\"v864\\\": 82.833, \\\"v720\\\": 86.18}}}\",\"ufq\":\"\",\"volume_info_json\":\"\",\"transcode_feature_id\":\"25b3faebdda74a9e438e851988a6efcc\",\"dec_info\":\"\",\"gearvqm\":\"\",\"audio_bit_rate\":32105}"
+      },
+      {
+        "Bitrate": 421044,
+        "QualityType": 14,
+        "BitrateFPS": 30,
+        "GearName": "adapt_lower_720_1",
+        "PlayAddr": {
+          "DataSize": "2968364",
+          "Width": 720,
+          "Height": 1280,
+          "Uri": "v14044g50000dc5rucfog65ilfk3hp30",
+          "UrlList": [
+            "https://v16-webapp-prime.us.tiktok.com/video/tos/alisg/tos-alisg-pve-0037c001/oQCf7F8ZA44RxDl5EG6BxV1gILEECrWUgQBLIe/?a=1988&bti=ODszNWYuMDE6&&bt=411&ft=aEeq8qT0mIoPD123wCWS3wUCmJAbMeF~O5&mime_type=video_mp4&rc=OTlpNGY4M2lnNmg8ZGk1Z0BpM3M2aWw5cmZ1ZjMzODczNEAwY2BhYy80Xl4xLjY2Ni5fYSMwZWhpMmRjcjJhLS1kMTFzcw%3D%3D&expire=1796234385&l=20261130175848547AFE3E83816E145B99&ply_type=2&policy=2&signature=6afe92ee5b6ef8b86a6a2e0b43ff2d6d&tk=tt_chain_token&btag=e00088000",
+            "https://v19-webapp-prime.us.tiktok.com/video/tos/alisg/tos-alisg-pve-0037c001/oQCf7F8ZA44RxDl5EG6BxV1gILEECrWUgQBLIe/?a=1988&bti=ODszNWYuMDE6&&bt=411&ft=aEeq8qT0mIoPD123wCWS3wUCmJAbMeF~O5&mime_type=video_mp4&rc=OTlpNGY4M2lnNmg8ZGk1Z0BpM3M2aWw5cmZ1ZjMzODczNEAwY2BhYy80Xl4xLjY2Ni5fYSMwZWhpMmRjcjJhLS1kMTFzcw%3D%3D&expire=1796234385&l=20261130175848547AFE3E83816E145B99&ply_type=2&policy=2&signature=6afe92ee5b6ef8b86a6a2e0b43ff2d6d&tk=tt_chain_token&btag=e00088000",
+            "https://www.tiktok.com/aweme/v1/play/?faid=1988&file_id=bd129f9a991e43adaf7025fcd1cff636&is_play_url=1&item_id=7713469055042145557&line=0&ply_type=2&pt=dGlrdG9rLndlYmFyY2guZ2F0ZXdheSYvQHJldmFyb3RlY2gvdmlkZW8vNzcxMzQ2OTA1NTA0MjE0NTU1NyYyMDI2MTEzMDE3NTg0ODU0N0FGRTNFODM4MTZFMTQ1Qjk5JjE3OTYwNjE1MjkmNjFhMmJiNzViNDZj&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLjlmM2UyMzQyOGU4MWFhOTE0MGJmY2Y5ZDUyNGNmOTY3&tk=tt_chain_token&video_id=v14044g50000dc5rucfog65ilfk3hp30"
+          ],
+          "UrlKey": "v14044g50000dc5rucfog65ilfk3hp30_bytevc1_720p_421044",
+          "FileHash": "5f164375ab70b197753d882ec1554826",
+          "FileCs": "c:0-48208-ca66"
+        },
+        "CodecType": "h265_hvc1",
+        "MVMAF": "{\"v2.0\": {\"srv1\": {\"v1080\": 94.739, \"v960\": 96.714, \"v864\": 97.76, \"v720\": 98.73}, \"ori\": {\"v1080\": 85.694, \"v960\": 88.913, \"v864\": 90.774, \"v720\": 94.052}}}",
+        "Format": "mp4",
+        "VideoExtra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 141271}, {\\\"time\\\": 2, \\\"offset\\\": 175268}, {\\\"time\\\": 3, \\\"offset\\\": 203822}, {\\\"time\\\": 4, \\\"offset\\\": 247672}, {\\\"time\\\": 5, \\\"offset\\\": 285818}, {\\\"time\\\": 10, \\\"offset\\\": 448183}]\",\"mvmaf\":\"{\\\"v2.0\\\": {\\\"srv1\\\": {\\\"v1080\\\": 94.739, \\\"v960\\\": 96.714, \\\"v864\\\": 97.76, \\\"v720\\\": 98.73}, \\\"ori\\\": {\\\"v1080\\\": 85.694, \\\"v960\\\": 88.913, \\\"v864\\\": 90.774, \\\"v720\\\": 94.052}}}\",\"ufq\":\"{\\\"enh\\\":91.202,\\\"playback\\\":{\\\"ori\\\":80.896,\\\"srv1\\\":89.941},\\\"src\\\":85.142,\\\"trans\\\":80.896,\\\"version\\\":\\\"v1.2\\\"}\",\"volume_info_json\":\"\",\"transcode_feature_id\":\"16824e2b14f368e814d9e14974239b45\",\"dec_info\":\"\",\"gearvqm\":\"{\\\"v3.0\\\": {\\\"ori\\\": 93.845, \\\"sr20\\\": 99.984}}\",\"audio_bit_rate\":64210,\"ps_info\":\"{\\\"vps\\\": \\\"AQwC//8BYAAAAwAAAwAAAwAAAwC6AACIJElgSA==\\\", \\\"sps\\\": \\\"AQMBYAAAAwAAAwAAAwAAAwC6AACgBaIAUBZYgkSXJIkQTPCEREREREYR8xPOX+/+v82fy/+v8yh+S/3/1/mz+X/1/jOEAg5qAgICCAAAAwAIAAADAPBA\\\", \\\"pps\\\": \\\"AcElPAiQ\\\"}\",\"vq_enhance\":\"640\"}"
+      },
+      {
+        "Bitrate": 339977,
+        "QualityType": 28,
+        "BitrateFPS": 30,
+        "GearName": "adapt_540_1",
+        "PlayAddr": {
+          "DataSize": "2396842",
+          "Width": 576,
+          "Height": 1024,
+          "Uri": "v14044g50000dc5rucfog65ilfk3hp30",
+          "UrlList": [
+            "https://v16-webapp-prime.us.tiktok.com/video/tos/alisg/tos-alisg-pve-0037c001/owQ8IUEDSVfB4lZQ6r7LE5GE2CF1eRACgxBZBg/?a=1988&bti=ODszNWYuMDE6&&bt=332&ft=aEeq8qT0mIoPD123wCWS3wUCmJAbMeF~O5&mime_type=video_mp4&rc=aDs6NDhpPDc8OGVkNDo4Z0BpM3M2aWw5cmZ1ZjMzODczNEAwMF9fXzReNjAxYzUtLi1gYSMwZWhpMmRjcjJhLS1kMTFzcw%3D%3D&expire=1796234385&l=20261130175848547AFE3E83816E145B99&ply_type=2&policy=2&signature=a7a8822d4fb418537f099d8d9b40a7e7&tk=tt_chain_token&btag=e00088000",
+            "https://v19-webapp-prime.us.tiktok.com/video/tos/alisg/tos-alisg-pve-0037c001/owQ8IUEDSVfB4lZQ6r7LE5GE2CF1eRACgxBZBg/?a=1988&bti=ODszNWYuMDE6&&bt=332&ft=aEeq8qT0mIoPD123wCWS3wUCmJAbMeF~O5&mime_type=video_mp4&rc=aDs6NDhpPDc8OGVkNDo4Z0BpM3M2aWw5cmZ1ZjMzODczNEAwMF9fXzReNjAxYzUtLi1gYSMwZWhpMmRjcjJhLS1kMTFzcw%3D%3D&expire=1796234385&l=20261130175848547AFE3E83816E145B99&ply_type=2&policy=2&signature=a7a8822d4fb418537f099d8d9b40a7e7&tk=tt_chain_token&btag=e00088000",
+            "https://www.tiktok.com/aweme/v1/play/?faid=1988&file_id=cd0517018afb453994a97fb5b1b7383e&is_play_url=1&item_id=7713469055042145557&line=0&ply_type=2&pt=dGlrdG9rLndlYmFyY2guZ2F0ZXdheSYvQHJldmFyb3RlY2gvdmlkZW8vNzcxMzQ2OTA1NTA0MjE0NTU1NyYyMDI2MTEzMDE3NTg0ODU0N0FGRTNFODM4MTZFMTQ1Qjk5JjE3OTYwNjE1MjkmNjFhMmJiNzViNDZj&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLmYwZjQ5NWI5MWJjODUxNjBmMDRiYzFlMzRiNjkyYjU4&tk=tt_chain_token&video_id=v14044g50000dc5rucfog65ilfk3hp30"
+          ],
+          "UrlKey": "v14044g50000dc5rucfog65ilfk3hp30_bytevc1_540p_339977",
+          "FileHash": "7c90c3dd35c163175bd51086dc06543e",
+          "FileCs": "c:0-48208-8710"
+        },
+        "CodecType": "h265_hvc1",
+        "MVMAF": "{\"v2.0\": {\"srv1\": {\"v1080\": 93.085, \"v960\": 94.81, \"v864\": 96.137, \"v720\": 97.587}, \"ori\": {\"v1080\": 81.527, \"v960\": 84.329, \"v864\": 86.828, \"v720\": 90.36}}}",
+        "Format": "mp4",
+        "VideoExtra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 126918}, {\\\"time\\\": 2, \\\"offset\\\": 152817}, {\\\"time\\\": 3, \\\"offset\\\": 174515}, {\\\"time\\\": 4, \\\"offset\\\": 210595}, {\\\"time\\\": 5, \\\"offset\\\": 243281}, {\\\"time\\\": 10, \\\"offset\\\": 372176}]\",\"mvmaf\":\"{\\\"v2.0\\\": {\\\"srv1\\\": {\\\"v1080\\\": 93.085, \\\"v960\\\": 94.81, \\\"v864\\\": 96.137, \\\"v720\\\": 97.587}, \\\"ori\\\": {\\\"v1080\\\": 81.527, \\\"v960\\\": 84.329, \\\"v864\\\": 86.828, \\\"v720\\\": 90.36}}}\",\"ufq\":\"{\\\"enh\\\":91.202,\\\"playback\\\":{\\\"ori\\\":77.597,\\\"srv1\\\":89.155},\\\"src\\\":85.142,\\\"trans\\\":77.597,\\\"version\\\":\\\"v1.2\\\"}\",\"volume_info_json\":\"\",\"transcode_feature_id\":\"9a8e1cfd05d2db73f6e53a23f459904c\",\"dec_info\":\"\",\"gearvqm\":\"{\\\"v3.0\\\": {\\\"ori\\\": 90.183, \\\"sr20\\\": 98.935}}\",\"audio_bit_rate\":32105,\"ps_info\":\"{\\\"vps\\\": \\\"AQwC//8BYAAAAwAAAwAAAwAAAwC6AACIJElgSA==\\\", \\\"sps\\\": \\\"AQMBYAAAAwAAAwAAAwAAAwC6AACgBIIAQBZYgkSXJIkQTPCEREREREYR8xPOX+/+v82fy/+v8yh+S/3/1/mz+X/1/jOEAg5qAgICCAAAAwAIAAADAPBA\\\", \\\"pps\\\": \\\"AcElPAiQ\\\"}\",\"vq_enhance\":\"640\"}"
+      }
+    ],
+    "size": "3295699",
+    "VQScore": "69.12",
+    "claInfo": {
+      "hasOriginalAudio": true,
+      "enableAutoCaption": true,
+      "originalLanguageInfo": {
+        "language": "ara-SA",
+        "languageID": "34",
+        "languageCode": "ar",
+        "canTranslateRealTimeNoCheck": true
+      },
+      "captionInfos": [
+        {
+          "language": "ara-SA",
+          "languageID": "34",
+          "url": "https://v16m-webapp.tiktokcdn-us.com/6e3d54743289284558f54278bc62d31e/6b105c91/video/tos/alisg/tos-alisg-pv-0037/9be4793f6e314b56a9cedae030b5ae2c/?a=1988&bti=ODszNWYuMDE6&&bt=4051&ft=aEKq_qT0mIoPD123wCWS3wUCmJAbMeF~O5&mime_type=video_mp4&rc=M3M2aWw5cmZ1ZjMzODczNEBpM3M2aWw5cmZ1ZjMzODczNEAwZWhpMmRjcjJhLS1kMTFzYSMwZWhpMmRjcjJhLS1kMTFzcw%3D%3D&l=20261130175848547AFE3E83816E145B99&btag=e00048000",
+          "expire": "1796234385",
+          "captionFormat": "webvtt",
+          "isAutoGen": true,
+          "subID": "-1721056169",
+          "claSubtitleID": "7713480136876395270",
+          "languageCode": "ar",
+          "isOriginalCaption": true,
+          "urlList": [
+            "https://v16m-webapp.tiktokcdn-us.com/6e3d54743289284558f54278bc62d31e/6b105c91/video/tos/alisg/tos-alisg-pv-0037/9be4793f6e314b56a9cedae030b5ae2c/?a=1988&bti=ODszNWYuMDE6&&bt=4051&ft=aEKq_qT0mIoPD123wCWS3wUCmJAbMeF~O5&mime_type=video_mp4&rc=M3M2aWw5cmZ1ZjMzODczNEBpM3M2aWw5cmZ1ZjMzODczNEAwZWhpMmRjcjJhLS1kMTFzYSMwZWhpMmRjcjJhLS1kMTFzcw%3D%3D&l=20261130175848547AFE3E83816E145B99&btag=e00048000",
+            "https://v16m-webapp.tiktokcdn-us.com/6e3d54743289284558f54278bc62d31e/6b105c91/video/tos/alisg/tos-alisg-pv-0037/9be4793f6e314b56a9cedae030b5ae2c/?a=1988&bti=ODszNWYuMDE6&&bt=4051&ft=aEKq_qT0mIoPD123wCWS3wUCmJAbMeF~O5&mime_type=video_mp4&rc=M3M2aWw5cmZ1ZjMzODczNEBpM3M2aWw5cmZ1ZjMzODczNEAwZWhpMmRjcjJhLS1kMTFzYSMwZWhpMmRjcjJhLS1kMTFzcw%3D%3D&l=20261130175848547AFE3E83816E145B99&btag=e00048000",
+            "https://www.tiktok.com/aweme/v1/play/?faid=1988&format=webvtt&is_play_url=1&language=ara-SA&line=0&pt=dGlrdG9rLndlYmFyY2guZ2F0ZXdheSYvQHJldmFyb3RlY2gvdmlkZW8vNzcxMzQ2OTA1NTA0MjE0NTU1NyYyMDI2MTEzMDE3NTg0ODU0N0FGRTNFODM4MTZFMTQ1Qjk5JjE3OTYwNjE1MjkmNjFhMmJiNzViNDZj&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLjEyMGE1MmVlOWI2YTIyYmExMzI4OGZkZTVlOTRjZTE0&source=SmartPlayerSubtitleRedirect&version=1%3Awhisper_lid&video_id=v14044g50000dc5rucfog65ilfk3hp30"
+          ],
+          "variant": "whisper_lid",
+          "subtitleType": "1",
+          "translationType": "0"
+        }
+      ],
+      "captionsType": "1",
+      "noCaptionReason": null
+    },
+    "videoID": "v14044g50000dc5rucfog65ilfk3hp30",
+    "PlayAddrStruct": {
+      "DataSize": "3295699",
+      "Width": 576,
+      "Height": 1024,
+      "Uri": "v14044g50000dc5rucfog65ilfk3hp30",
+      "UrlList": [
+        "https://v16-webapp-prime.us.tiktok.com/video/tos/alisg/tos-alisg-pve-0037c001/oYV4LxDxIFA8ESBCGQEUJvEDBl7qfRgLre1Ig5/?a=1988&bti=ODszNWYuMDE6&&bt=456&ft=aEeq8qT0mIoPD123wCWS3wUCmJAbMeF~O5&mime_type=video_mp4&rc=ZWc0O2RnOTo0ZGZoOmhnPEBpM3M2aWw5cmZ1ZjMzODczNEAwNmAwNi5fNjAxMV5hNi1fYSMwZWhpMmRjcjJhLS1kMTFzcw%3D%3D&expire=1796234385&l=20261130175848547AFE3E83816E145B99&ply_type=2&policy=2&signature=85b3902fcd0f9e1646426057b5a794d9&tk=tt_chain_token&btag=e00088000",
+        "https://v19-webapp-prime.us.tiktok.com/video/tos/alisg/tos-alisg-pve-0037c001/oYV4LxDxIFA8ESBCGQEUJvEDBl7qfRgLre1Ig5/?a=1988&bti=ODszNWYuMDE6&&bt=456&ft=aEeq8qT0mIoPD123wCWS3wUCmJAbMeF~O5&mime_type=video_mp4&rc=ZWc0O2RnOTo0ZGZoOmhnPEBpM3M2aWw5cmZ1ZjMzODczNEAwNmAwNi5fNjAxMV5hNi1fYSMwZWhpMmRjcjJhLS1kMTFzcw%3D%3D&expire=1796234385&l=20261130175848547AFE3E83816E145B99&ply_type=2&policy=2&signature=85b3902fcd0f9e1646426057b5a794d9&tk=tt_chain_token&btag=e00088000",
+        "https://www.tiktok.com/aweme/v1/play/?faid=1988&file_id=b90d9ed7ae4c4a3197b61d9a38c19d3b&is_play_url=1&item_id=7713469055042145557&line=0&ply_type=2&pt=dGlrdG9rLndlYmFyY2guZ2F0ZXdheSYvQHJldmFyb3RlY2gvdmlkZW8vNzcxMzQ2OTA1NTA0MjE0NTU1NyYyMDI2MTEzMDE3NTg0ODU0N0FGRTNFODM4MTZFMTQ1Qjk5JjE3OTYwNjE1MjkmNjFhMmJiNzViNDZj&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLmU5ZmY3MmM0OGQyZTk3M2EyOTkyZDUxMDFlY2FiOGFj&tk=tt_chain_token&video_id=v14044g50000dc5rucfog65ilfk3hp30"
+      ],
+      "UrlKey": "v14044g50000dc5rucfog65ilfk3hp30_h264_540p_467475",
+      "FileHash": "f0c13c6c1aba0136c67dca77e3953ce5",
+      "FileCs": "c:0-47343-aaf2"
+    }
+  },
+  "author": {
+    "id": "7705418503692944392",
+    "shortId": "",
+    "uniqueId": "revarotech",
+    "nickname": "Revaro Tech",
+    "avatarLarger": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/4130f598ac1f5f92ba6d76ff9563708e~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=d226e240&x-expires=1796230800&x-signature=4Lvml7ru6DrH07jaqdZ3FLmV7as%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "avatarMedium": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/4130f598ac1f5f92ba6d76ff9563708e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=41024fd4&x-expires=1796230800&x-signature=JyEdbZ7XOMR6FOEDStXnf%2BIT4FM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "avatarThumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/4130f598ac1f5f92ba6d76ff9563708e~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=3115310d&x-expires=1796230800&x-signature=tzUCzeiituRz81DQx7BX7YRN1aY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "signature": "📱 عالم صيانة الهواتف\n🛠️ تقنيات • أدوات • حلول\n⚡ Revaro",
+    "createTime": 1794057616,
+    "verified": false,
+    "secUid": "MS4wLjABAAAA7Vj4wCvgpPk70rPm0cSKYwafbpurG_iVeutJlQfLuDqHMvv0r_gF4uDREluiwVs5",
+    "ftc": false,
+    "relation": 0,
+    "openFavorite": false,
+    "commentSetting": 0,
+    "duetSetting": 0,
+    "stitchSetting": 0,
+    "privateAccount": false,
+    "secret": false,
+    "isADVirtual": false,
+    "roomId": "",
+    "uniqueIdModifyTime": 0,
+    "ttSeller": false,
+    "downloadSetting": 0,
+    "recommendReason": "",
+    "nowInvitationCardUrl": "",
+    "nickNameModifyTime": 0,
+    "isEmbedBanned": false,
+    "canExpPlaylist": false,
+    "suggestAccountBind": false,
+    "UserStoryStatus": 0,
+    "shortDramaCreator": {}
+  },
+  "music": {
+    "id": "7713469095160613653",
+    "title": "الصوت الأصلي",
+    "playUrl": "https://v16m.tiktokcdn-us.com/654b29dd6d8a94b90d638a4eb4fbd80b/6b0e0df1/video/tos/alisg/tos-alisg-v-27dcd7/oUI70mgWCEAgiAerCGA1EvELf9UA1BBQyDjJCF/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThXq2EVXq8Zmo&mime_type=audio_mpeg&rc=M2xkcWs5cmx1ZjMzODU8NEBpM2xkcWs5cmx1ZjMzODU8NEAwYWRsMmQ0cjJhLS1kMS1zYSMwYWRsMmQ0cjJhLS1kMS1zcw%3D%3D&vvpl=1&l=20261130175848547AFE3E83816E145B99&btag=e00048000",
+    "coverLarge": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/4130f598ac1f5f92ba6d76ff9563708e~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=d226e240&x-expires=1796230800&x-signature=4Lvml7ru6DrH07jaqdZ3FLmV7as%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "coverMedium": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/4130f598ac1f5f92ba6d76ff9563708e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=41024fd4&x-expires=1796230800&x-signature=JyEdbZ7XOMR6FOEDStXnf%2BIT4FM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "coverThumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/4130f598ac1f5f92ba6d76ff9563708e~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=3115310d&x-expires=1796230800&x-signature=tzUCzeiituRz81DQx7BX7YRN1aY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "authorName": "Revaro Tech",
+    "original": true,
+    "private": false,
+    "duration": 56,
+    "scheduleSearchTime": 0,
+    "collected": false,
+    "preciseDuration": {
+      "preciseDuration": 56.42444,
+      "preciseShootDuration": 56.42444,
+      "preciseAuditionDuration": 56.42444,
+      "preciseVideoDuration": 56.42444
+    },
+    "isCopyrighted": false,
+    "tt2dsp": {
+      "tt_to_dsp_song_infos": []
+    },
+    "is_unlimited_music": false,
+    "is_commerce_music": true,
+    "shoot_duration": 56
+  },
+  "challenges": [
+    {
+      "id": "7713468276054949894",
+      "title": "ترميم_المسارات",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    },
+    {
+      "id": "1678438136227841",
+      "title": "صيانة_موبايل",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    },
+    {
+      "id": "1677674685481986",
+      "title": "هاردوير",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    },
+    {
+      "id": "79708299",
+      "title": "revaro",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    },
+    {
+      "id": "22222030",
+      "title": "mobilerepair",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    }
+  ],
+  "stats": {
+    "diggCount": 30000,
+    "shareCount": 1117,
+    "commentCount": 291,
+    "playCount": 462600,
+    "collectCount": "4381"
+  },
+  "statsV2": {
+    "diggCount": "30000",
+    "shareCount": "1117",
+    "commentCount": "291",
+    "playCount": "462600",
+    "collectCount": "4381",
+    "repostCount": "0"
+  },
+  "warnInfo": [],
+  "originalItem": false,
+  "officalItem": false,
+  "textExtra": [
+    {
+      "awemeId": "",
+      "start": 69,
+      "end": 84,
+      "hashtagId": "7713468276054949894",
+      "hashtagName": "ترميم_المسارات",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    },
+    {
+      "awemeId": "",
+      "start": 85,
+      "end": 98,
+      "hashtagId": "1678438136227841",
+      "hashtagName": "صيانة_موبايل",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    },
+    {
+      "awemeId": "",
+      "start": 99,
+      "end": 107,
+      "hashtagId": "1677674685481986",
+      "hashtagName": "هاردوير",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    },
+    {
+      "awemeId": "",
+      "start": 108,
+      "end": 115,
+      "hashtagId": "79708299",
+      "hashtagName": "revaro",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    },
+    {
+      "awemeId": "",
+      "start": 116,
+      "end": 129,
+      "hashtagId": "22222030",
+      "hashtagName": "mobilerepair",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    }
+  ],
+  "secret": false,
+  "forFriend": false,
+  "digged": false,
+  "itemCommentStatus": 0,
+  "isProhibited": false,
+  "penaltyContext": {
+    "status": 102,
+    "video_status": 10,
+    "tns_status": "102",
+    "reviewed": "0",
+    "ec_global_verdict": 1,
+    "arb_content_safety_status": 102,
+    "conclu_lifecycle_status": 1100,
+    "conclu_lifecycle_reason": 1101,
+    "conclu_calculated_time": "1796061529046",
+    "display_penalty_type": "0",
+    "display_ui_type": "0",
+    "display_policy": 0,
+    "conclu_refine_reason": "1101",
+    "aweme_type": 0,
+    "is_visitor_owner": false
+  },
+  "takeDown": 0,
+  "effectStickers": [],
+  "authorStats": {
+    "followerCount": 30400,
+    "followingCount": 22,
+    "heart": 112200,
+    "heartCount": 112200,
+    "videoCount": 28,
+    "diggCount": 74,
+    "friendCount": 0
+  },
+  "privateItem": false,
+  "duetEnabled": true,
+  "stitchEnabled": true,
+  "stickersOnItem": [],
+  "isAd": false,
+  "shareEnabled": true,
+  "comments": [],
+  "duetDisplay": 0,
+  "stitchDisplay": 0,
+  "indexEnabled": true,
+  "locationCreated": "IQ",
+  "suggestedWords": [
+    "mobile",
+    "Fixing Broken Phone",
+    "Mobile Mechanic"
+  ],
+  "contents": [
+    {
+      "desc": "ترميم المسارات المقطوعة بدون تبديل البورد 🔧 شرح عملي لفنيي الصيانة.",
+      "textExtra": []
+    },
+    {
+      "desc": "",
+      "textExtra": []
+    },
+    {
+      "desc": "#ترميم_المسارات #صيانة_موبايل #هاردوير #Revaro #MobileRepair",
+      "textExtra": [
+        {
+          "awemeId": "",
+          "start": 0,
+          "end": 15,
+          "hashtagId": "7713468276054949894",
+          "hashtagName": "ترميم_المسارات",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        },
+        {
+          "awemeId": "",
+          "start": 16,
+          "end": 29,
+          "hashtagId": "1678438136227841",
+          "hashtagName": "صيانة_موبايل",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        },
+        {
+          "awemeId": "",
+          "start": 30,
+          "end": 38,
+          "hashtagId": "1677674685481986",
+          "hashtagName": "هاردوير",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        },
+        {
+          "awemeId": "",
+          "start": 39,
+          "end": 46,
+          "hashtagId": "79708299",
+          "hashtagName": "revaro",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        },
+        {
+          "awemeId": "",
+          "start": 47,
+          "end": 60,
+          "hashtagId": "22222030",
+          "hashtagName": "mobilerepair",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        }
+      ]
+    }
+  ],
+  "collected": false,
+  "channelTags": [],
+  "item_control": {
+    "can_repost": true
+  },
+  "IsAigc": false,
+  "AIGCDescription": "",
+  "ShowAIGC": true,
+  "backendSourceEventTracking": "",
+  "CategoryType": 120,
+  "textLanguage": "ar",
+  "textTranslatable": true,
+  "authorStatsV2": {
+    "followerCount": "30400",
+    "followingCount": "22",
+    "heart": "112200",
+    "heartCount": "112200",
+    "videoCount": "28",
+    "diggCount": "74",
+    "friendCount": "0"
+  },
+  "isReviewing": false,
+  "creatorAIComment": {
+    "hasAITopic": false,
+    "categoryList": [],
+    "eligibleVideo": false,
+    "notEligibleReason": 101
+  },
+  "user": "revarotech",
+  "date": "2026-11-29T05:59:33",
+  "post_type": "video"
+}
