@@ -1,0 +1,423 @@
+{
+  "id": "7713272198621891873",
+  "desc": "#osdev #computerscience #lowlevelsoftware #baremetalcoding #rustcode ",
+  "createTime": "1795886136",
+  "scheduleTime": 0,
+  "video": {
+    "id": "7713272198621891873",
+    "height": 0,
+    "width": 0,
+    "duration": 0,
+    "ratio": "",
+    "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/e9632fbd70694e54b92cd8657bd7b5f2~tplv-photomode-image.jpeg?dr=9616&x-expires=1796306400&x-signature=IVJOo61c7PvlFtDgA77yIL201Ss%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+    "originCover": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/e9632fbd70694e54b92cd8657bd7b5f2~tplv-photomode-image.jpeg?dr=9616&x-expires=1796306400&x-signature=IVJOo61c7PvlFtDgA77yIL201Ss%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+    "dynamicCover": "",
+    "playAddr": "",
+    "downloadAddr": "",
+    "shareCover": [
+      ""
+    ],
+    "reflowCover": ""
+  },
+  "author": {
+    "id": "7547148213964719126",
+    "shortId": "",
+    "uniqueId": "thbichoelect",
+    "nickname": "lawnetworking.org",
+    "avatarLarger": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/a1873b88173ab14d91e86dfcd8703ebe~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=40a29947&x-expires=1796306400&x-signature=E%2F3xpoJif%2FEYGF1ZGWZeVW88SvM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "avatarMedium": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/a1873b88173ab14d91e86dfcd8703ebe~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=bdb153a2&x-expires=1796306400&x-signature=zAjArC7TMYiD8x0ODd9sMwblJo8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "avatarThumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/a1873b88173ab14d91e86dfcd8703ebe~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=7172d808&x-expires=1796306400&x-signature=x8no8RVApH57XkmIEAH0T9iN2V4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "signature": "Might have to rewrite Linux in rust lol.\n\nhttps://github.com/saphhic",
+    "createTime": 1757207613,
+    "verified": false,
+    "secUid": "MS4wLjABAAAA1mojMpnLQeEQOsfK92VkCaChxaIPoLF1ZxukiHqDBMtLJFAOVG7yY10j_ZDKKxEr",
+    "ftc": false,
+    "relation": 0,
+    "openFavorite": false,
+    "commentSetting": 0,
+    "duetSetting": 0,
+    "stitchSetting": 0,
+    "privateAccount": false,
+    "secret": false,
+    "isADVirtual": false,
+    "roomId": "",
+    "uniqueIdModifyTime": 0,
+    "ttSeller": false,
+    "downloadSetting": 0,
+    "recommendReason": "",
+    "nowInvitationCardUrl": "",
+    "nickNameModifyTime": 0,
+    "isEmbedBanned": false,
+    "canExpPlaylist": false,
+    "suggestAccountBind": false,
+    "UserStoryStatus": 0,
+    "shortDramaCreator": {}
+  },
+  "music": {
+    "id": "7699496043805559582",
+    "title": "original sound",
+    "playUrl": "https://v16m.tiktokcdn-us.com/913e27ccf1d9c18aecab5a0272a57ce8/6b0f2e64/video/tos/useast8/tos-useast8-v-27dcd7-tx2/ooGl0betAEsGrLAQBOrFJfUkIaIQNIfAm4GAfM/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThC.DEVXq8Zmo&mime_type=audio_mpeg&rc=M3A8cXQ5cnE0ZTMzaTU8NEBpM3A8cXQ5cnE0ZTMzaTU8NEA2bHBwMmRzaWFhLS1kMTJzYSM2bHBwMmRzaWFhLS1kMTJzcw%3D%3D&vvpl=1&l=2026120114301955DEE51E8DA91E1056C5&btag=e00070000",
+    "coverLarge": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/d64962e2de67f18e1c08419d60f9e3a1~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=200c1be4&x-expires=1796306400&x-signature=M32tFYyQSrtjtyihHqO84XJSFig%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "coverMedium": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/d64962e2de67f18e1c08419d60f9e3a1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=92d09e6c&x-expires=1796306400&x-signature=Piq7FwJFNZBIsdKIiI0MzUuNT3I%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "coverThumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/d64962e2de67f18e1c08419d60f9e3a1~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=fbd7d9da&x-expires=1796306400&x-signature=j3xGrfi7x12LXiHunvgENpHYKow%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "authorName": "𝙔𝙀𝘽𝘼𝘿𝙄𝘼𝙃",
+    "original": true,
+    "private": false,
+    "duration": 9,
+    "scheduleSearchTime": 0,
+    "collected": false,
+    "preciseDuration": {
+      "preciseDuration": 9.090563,
+      "preciseShootDuration": 9.090563,
+      "preciseAuditionDuration": 9.090563,
+      "preciseVideoDuration": 9.090563
+    },
+    "isCopyrighted": false,
+    "tt2dsp": {
+      "tt_to_dsp_song_infos": []
+    },
+    "is_unlimited_music": false,
+    "is_commerce_music": true,
+    "shoot_duration": 9
+  },
+  "challenges": [
+    {
+      "id": "1697576204692485",
+      "title": "osdev",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    },
+    {
+      "id": "13734065",
+      "title": "computerscience",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    },
+    {
+      "id": "7713270813029302311",
+      "title": "lowlevelsoftware",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    },
+    {
+      "id": "7488826521591906326",
+      "title": "baremetalcoding",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    },
+    {
+      "id": "7037121640446033966",
+      "title": "rustcode",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    }
+  ],
+  "stats": {
+    "diggCount": 6781,
+    "shareCount": 552,
+    "commentCount": 92,
+    "playCount": 40100,
+    "collectCount": "1130"
+  },
+  "statsV2": {
+    "diggCount": "6781",
+    "shareCount": "552",
+    "commentCount": "92",
+    "playCount": "40100",
+    "collectCount": "1130",
+    "repostCount": "0"
+  },
+  "warnInfo": [],
+  "originalItem": false,
+  "officalItem": false,
+  "textExtra": [
+    {
+      "awemeId": "",
+      "start": 0,
+      "end": 6,
+      "hashtagId": "1697576204692485",
+      "hashtagName": "osdev",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    },
+    {
+      "awemeId": "",
+      "start": 7,
+      "end": 23,
+      "hashtagId": "13734065",
+      "hashtagName": "computerscience",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    },
+    {
+      "awemeId": "",
+      "start": 24,
+      "end": 41,
+      "hashtagId": "7713270813029302311",
+      "hashtagName": "lowlevelsoftware",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    },
+    {
+      "awemeId": "",
+      "start": 42,
+      "end": 58,
+      "hashtagId": "7488826521591906326",
+      "hashtagName": "baremetalcoding",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    },
+    {
+      "awemeId": "",
+      "start": 59,
+      "end": 68,
+      "hashtagId": "7037121640446033966",
+      "hashtagName": "rustcode",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    }
+  ],
+  "secret": false,
+  "forFriend": false,
+  "digged": false,
+  "itemCommentStatus": 0,
+  "isProhibited": false,
+  "takeDown": 0,
+  "effectStickers": [],
+  "authorStats": {
+    "followerCount": 852,
+    "followingCount": 0,
+    "heart": 46000,
+    "heartCount": 46000,
+    "videoCount": 27,
+    "diggCount": 1166,
+    "friendCount": 0
+  },
+  "privateItem": false,
+  "stickersOnItem": [],
+  "isAd": false,
+  "shareEnabled": true,
+  "comments": [],
+  "duetDisplay": 0,
+  "stitchDisplay": 0,
+  "indexEnabled": true,
+  "imagePost": {
+    "images": [
+      {
+        "imageURL": {
+          "urlList": [
+            "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/e9632fbd70694e54b92cd8657bd7b5f2~tplv-photomode-image.jpeg?dr=9616&x-expires=1796306400&x-signature=IVJOo61c7PvlFtDgA77yIL201Ss%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+            "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/e9632fbd70694e54b92cd8657bd7b5f2~tplv-photomode-image.jpeg?dr=9616&x-expires=1796306400&x-signature=r0w2PQq6grQPPk2u5MFiUWApepY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+          ]
+        },
+        "imageWidth": 1576,
+        "imageHeight": 2048
+      },
+      {
+        "imageURL": {
+          "urlList": [
+            "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/b955c0fb6ad94a34b992f48820e05c3a~tplv-photomode-image.jpeg?dr=9616&x-expires=1796306400&x-signature=pfGRsQ4cLFMPnS%2BYj6U5JJtOD3Y%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+            "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/b955c0fb6ad94a34b992f48820e05c3a~tplv-photomode-image.jpeg?dr=9616&x-expires=1796306400&x-signature=UFz5%2BXAzUqEEBSyVcq8iUr3krm8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+          ]
+        },
+        "imageWidth": 2148,
+        "imageHeight": 2048
+      }
+    ],
+    "cover": {
+      "imageURL": {
+        "urlList": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/e9632fbd70694e54b92cd8657bd7b5f2~tplv-photomode-image.jpeg?dr=9616&x-expires=1796306400&x-signature=IVJOo61c7PvlFtDgA77yIL201Ss%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/e9632fbd70694e54b92cd8657bd7b5f2~tplv-photomode-image.jpeg?dr=9616&x-expires=1796306400&x-signature=r0w2PQq6grQPPk2u5MFiUWApepY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        ]
+      },
+      "imageWidth": 1576,
+      "imageHeight": 2048
+    },
+    "shareCover": {
+      "imageURL": {
+        "urlList": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/e9632fbd70694e54b92cd8657bd7b5f2~tplv-photomode-image.jpeg?dr=9616&x-expires=1796306400&x-signature=IVJOo61c7PvlFtDgA77yIL201Ss%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/e9632fbd70694e54b92cd8657bd7b5f2~tplv-photomode-image.jpeg?dr=9616&x-expires=1796306400&x-signature=r0w2PQq6grQPPk2u5MFiUWApepY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        ]
+      },
+      "imageWidth": 1576,
+      "imageHeight": 2048
+    },
+    "title": ""
+  },
+  "locationCreated": "ES",
+  "suggestedWords": [
+    "Coding",
+    "Coding Computer",
+    "Computer Science",
+    "Computer",
+    "Computer Programming",
+    "Code Software",
+    "Coding Programming",
+    "Software Development",
+    "computer systems",
+    "codingtiktok"
+  ],
+  "contents": [
+    {
+      "desc": "#osdev #computerscience #lowlevelsoftware #baremetalcoding #rustcode ",
+      "textExtra": [
+        {
+          "awemeId": "",
+          "start": 0,
+          "end": 6,
+          "hashtagId": "1697576204692485",
+          "hashtagName": "osdev",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        },
+        {
+          "awemeId": "",
+          "start": 7,
+          "end": 23,
+          "hashtagId": "13734065",
+          "hashtagName": "computerscience",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        },
+        {
+          "awemeId": "",
+          "start": 24,
+          "end": 41,
+          "hashtagId": "7713270813029302311",
+          "hashtagName": "lowlevelsoftware",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        },
+        {
+          "awemeId": "",
+          "start": 42,
+          "end": 58,
+          "hashtagId": "7488826521591906326",
+          "hashtagName": "baremetalcoding",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        },
+        {
+          "awemeId": "",
+          "start": 59,
+          "end": 68,
+          "hashtagId": "7037121640446033966",
+          "hashtagName": "rustcode",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        }
+      ]
+    }
+  ],
+  "collected": false,
+  "videoSuggestWordsList": {
+    "video_suggest_words_struct": [
+      {
+        "words": [
+          {
+            "word": "computer systems a programmer's perspective",
+            "word_id": "2660679226755762083"
+          },
+          {
+            "word": "i need more knowledge",
+            "word_id": "5944460450100862099"
+          },
+          {
+            "word": "low level software dev",
+            "word_id": "1720487655262886338"
+          },
+          {
+            "word": "bare metal coding tutorial",
+            "word_id": "138507949922568862"
+          },
+          {
+            "word": "advantages of bare metal coding",
+            "word_id": "5335193116239010326"
+          }
+        ],
+        "scene": "comment_top",
+        "hint_text": "Search:"
+      },
+      {
+        "words": [
+          {
+            "word": "i need more knowledge",
+            "word_id": "5944460450100862099"
+          }
+        ],
+        "scene": "feed_bar",
+        "hint_text": "Search · "
+      }
+    ]
+  },
+  "channelTags": [],
+  "item_control": {
+    "can_repost": true
+  },
+  "IsAigc": false,
+  "aigcLabelType": "2",
+  "AIGCDescription": "",
+  "ShowAIGC": true,
+  "backendSourceEventTracking": "",
+  "CategoryType": 120,
+  "textLanguage": "un",
+  "textTranslatable": false,
+  "titleLanguage": "un",
+  "titleTranslatable": false,
+  "authorStatsV2": {
+    "followerCount": "852",
+    "followingCount": "0",
+    "heart": "46000",
+    "heartCount": "46000",
+    "videoCount": "27",
+    "diggCount": "1166",
+    "friendCount": "0"
+  },
+  "isReviewing": false,
+  "creatorAIComment": {
+    "hasAITopic": false,
+    "categoryList": [],
+    "eligibleVideo": false,
+    "notEligibleReason": 101
+  },
+  "user": "thbichoelect",
+  "date": "2026-11-28T17:15:36",
+  "post_type": "image"
+}
