@@ -1,0 +1,451 @@
+{
+  "id": "7714279433812577558",
+  "desc": "#fyp #slideshow #christmas #flo75689 #imnothinglikeyall",
+  "createTime": "1796120654",
+  "scheduleTime": 0,
+  "video": {
+    "id": "7714279433812577558",
+    "height": 0,
+    "width": 0,
+    "duration": 0,
+    "ratio": "",
+    "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/bc24997d7d4c4703afa1d81bae9c9ce2~tplv-photomode-image.jpeg?dr=9616&x-expires=1796302800&x-signature=IUcwdzmC7Ey1LUj7P1uKVeiZRxg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+    "originCover": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/bc24997d7d4c4703afa1d81bae9c9ce2~tplv-photomode-image.jpeg?dr=9616&x-expires=1796302800&x-signature=IUcwdzmC7Ey1LUj7P1uKVeiZRxg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+    "dynamicCover": "",
+    "playAddr": "",
+    "downloadAddr": "",
+    "shareCover": [
+      ""
+    ],
+    "reflowCover": ""
+  },
+  "author": {
+    "id": "6961441047680304134",
+    "shortId": "",
+    "uniqueId": "flo75689",
+    "nickname": "flo75689",
+    "avatarLarger": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/8d0c08a9237c1af6cce7b8d5a6b30f2e~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=be3092f2&x-expires=1796302800&x-signature=u9AMCFlZdZ3pTr%2FjGygdGoKmE1M%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "avatarMedium": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/8d0c08a9237c1af6cce7b8d5a6b30f2e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=cf2987df&x-expires=1796302800&x-signature=oOuxWcLNNNVRUuGDs72dgPMzSc8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "avatarThumb": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/8d0c08a9237c1af6cce7b8d5a6b30f2e~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=6d7497b6&x-expires=1796302800&x-signature=LuDac3oJ9lTJi6rZaZMEi%2BnYPio%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "signature": "hi\ngd: flo75689",
+    "createTime": 1631181386,
+    "verified": false,
+    "secUid": "MS4wLjABAAAAHL_mRQXIuuos11OWzwEH8sSBMSbrptEqqkvVfxKff7S88O3cO6EjeKnyffDBcJN4",
+    "ftc": false,
+    "relation": 0,
+    "openFavorite": false,
+    "commentSetting": 0,
+    "duetSetting": 0,
+    "stitchSetting": 0,
+    "privateAccount": false,
+    "secret": false,
+    "isADVirtual": false,
+    "roomId": "",
+    "uniqueIdModifyTime": 0,
+    "ttSeller": false,
+    "downloadSetting": 0,
+    "recommendReason": "",
+    "nowInvitationCardUrl": "",
+    "nickNameModifyTime": 0,
+    "isEmbedBanned": false,
+    "canExpPlaylist": false,
+    "suggestAccountBind": false,
+    "UserStoryStatus": 0,
+    "shortDramaCreator": {}
+  },
+  "music": {
+    "id": "6753170535640729601",
+    "title": "It's Beginning to Look a Lot like Christmas",
+    "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/da7ebaa840d5440ba15ebc30a005332e",
+    "coverLarge": "https://p19-common.tiktokcdn-us.com/tos-alisg-v-2774/35467ed0648143179b29ab41275f0c6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+    "coverMedium": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/35467ed0648143179b29ab41275f0c6f~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+    "coverThumb": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/35467ed0648143179b29ab41275f0c6f~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+    "authorName": "Michael Bublé",
+    "original": false,
+    "private": false,
+    "duration": 60,
+    "album": "Christmas - Deluxe Special Edition",
+    "scheduleSearchTime": 0,
+    "collected": false,
+    "preciseDuration": {
+      "preciseDuration": 60.047,
+      "preciseShootDuration": 60,
+      "preciseAuditionDuration": 60,
+      "preciseVideoDuration": 60
+    },
+    "isCopyrighted": true,
+    "tt2dsp": {
+      "tt_to_dsp_song_infos": [
+        {
+          "ShowStrategy": "1",
+          "Platform": 1,
+          "SongId": "669854831",
+          "Token": {
+            "AppleMusicToken": {
+              "DeveloperToken": "eyJhbGciOiJFUzI1NiIsImtpZCI6Ikc2Q0dLMjdWQzMifQ.eyJleHAiOjE3OTYyNDIzMDQsImlhdCI6MTc5NTk4MzEwNCwiaXNzIjoiTUo3OTdEOFU2RiJ9.PPD-tURnzVADG-H2BTVfue8I3UzuzjHMAzd1ZRCwWYilfF9vYC239fPRKvlHC9vYR0cxLGKKBQ0fCTbWLed9eQ"
+            }
+          },
+          "MetaSongId": "6753170516879624194"
+        },
+        {
+          "ShowStrategy": "1",
+          "Platform": 3,
+          "SongId": "3SwZekRsxV4zUSBHc3nlRz",
+          "MetaSongId": "6753170516879624194"
+        }
+      ]
+    },
+    "is_unlimited_music": false,
+    "is_commerce_music": false,
+    "shoot_duration": 60
+  },
+  "challenges": [
+    {
+      "id": "229207",
+      "title": "fyp",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    },
+    {
+      "id": "26276",
+      "title": "slideshow",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    },
+    {
+      "id": "3242",
+      "title": "christmas",
+      "desc": "",
+      "profileLarger": "https://p16-common-sign.tiktokcdn-us.com/tiktok-obj/c9800ebd5d079c04c2cc923248ded775.png~tplv-tiktokx-origin.image?dr=9627&x-expires=1796151600&x-signature=VqMM%2B0mK9U3VIO09jf4m9hVJ14E%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5",
+      "profileMedium": "https://p16-common-sign.tiktokcdn-us.com/tiktok-obj/c9800ebd5d079c04c2cc923248ded775.png~tplv-tiktokx-origin.image?dr=9627&x-expires=1796151600&x-signature=VqMM%2B0mK9U3VIO09jf4m9hVJ14E%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5",
+      "profileThumb": "https://p16-common-sign.tiktokcdn-us.com/tiktok-obj/c9800ebd5d079c04c2cc923248ded775.png~tplv-tiktokx-origin.image?dr=9627&x-expires=1796151600&x-signature=VqMM%2B0mK9U3VIO09jf4m9hVJ14E%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    },
+    {
+      "id": "7398978626118975520",
+      "title": "flo75689",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    },
+    {
+      "id": "1592875356832774",
+      "title": "imnothinglikeyall",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    }
+  ],
+  "stats": {
+    "diggCount": 12500,
+    "shareCount": 4117,
+    "commentCount": 112,
+    "playCount": 46300,
+    "collectCount": "1459"
+  },
+  "statsV2": {
+    "diggCount": "12500",
+    "shareCount": "4117",
+    "commentCount": "112",
+    "playCount": "46300",
+    "collectCount": "1459",
+    "repostCount": "0"
+  },
+  "warnInfo": [],
+  "originalItem": false,
+  "officalItem": false,
+  "textExtra": [
+    {
+      "awemeId": "",
+      "start": 0,
+      "end": 4,
+      "hashtagId": "229207",
+      "hashtagName": "fyp",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    },
+    {
+      "awemeId": "",
+      "start": 5,
+      "end": 15,
+      "hashtagId": "26276",
+      "hashtagName": "slideshow",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    },
+    {
+      "awemeId": "",
+      "start": 16,
+      "end": 26,
+      "hashtagId": "3242",
+      "hashtagName": "christmas",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    },
+    {
+      "awemeId": "",
+      "start": 27,
+      "end": 36,
+      "hashtagId": "7398978626118975520",
+      "hashtagName": "flo75689",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    },
+    {
+      "awemeId": "",
+      "start": 37,
+      "end": 55,
+      "hashtagId": "1592875356832774",
+      "hashtagName": "imnothinglikeyall",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    }
+  ],
+  "secret": false,
+  "forFriend": false,
+  "digged": false,
+  "itemCommentStatus": 0,
+  "isProhibited": false,
+  "takeDown": 0,
+  "effectStickers": [],
+  "authorStats": {
+    "followerCount": 224000,
+    "followingCount": 227,
+    "heart": 7400000,
+    "heartCount": 7400000,
+    "videoCount": 146,
+    "diggCount": 2974,
+    "friendCount": 0
+  },
+  "privateItem": false,
+  "stickersOnItem": [],
+  "isAd": false,
+  "shareEnabled": true,
+  "comments": [],
+  "duetDisplay": 0,
+  "stitchDisplay": 0,
+  "indexEnabled": true,
+  "imagePost": {
+    "images": [
+      {
+        "imageURL": {
+          "urlList": [
+            "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/bc24997d7d4c4703afa1d81bae9c9ce2~tplv-photomode-image.jpeg?dr=9616&x-expires=1796302800&x-signature=IUcwdzmC7Ey1LUj7P1uKVeiZRxg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+            "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/bc24997d7d4c4703afa1d81bae9c9ce2~tplv-photomode-image.jpeg?dr=9616&x-expires=1796302800&x-signature=V4IJ%2FF5OMB%2BwmHRaqP4s1c2ABbc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+          ]
+        },
+        "imageWidth": 1080,
+        "imageHeight": 2078
+      },
+      {
+        "imageURL": {
+          "urlList": [
+            "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/fd9f1188bdb446dcb23465e199c1e146~tplv-photomode-image.jpeg?dr=9616&x-expires=1796302800&x-signature=QCtgUTfKpreH4Wl1N2%2BxQGT3cKo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+            "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/fd9f1188bdb446dcb23465e199c1e146~tplv-photomode-image.jpeg?dr=9616&x-expires=1796302800&x-signature=Va%2Fh2ENf4ddSuqIA%2FMBiHq02S10%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+          ]
+        },
+        "imageWidth": 2598,
+        "imageHeight": 2078
+      },
+      {
+        "imageURL": {
+          "urlList": [
+            "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/59da7ce66cda4351a9683062dfb08b81~tplv-photomode-image.jpeg?dr=9616&x-expires=1796302800&x-signature=p4R94oNoePtTslgkg0Ai7%2B9FC9A%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+            "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/59da7ce66cda4351a9683062dfb08b81~tplv-photomode-image.jpeg?dr=9616&x-expires=1796302800&x-signature=rQZ3N%2FCxJgWdCgxcbIXteU1oqqk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+          ]
+        },
+        "imageWidth": 2117,
+        "imageHeight": 2078
+      },
+      {
+        "imageURL": {
+          "urlList": [
+            "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/786cc67958df49a489588afc52c5edbb~tplv-photomode-image.jpeg?dr=9616&x-expires=1796302800&x-signature=3jqris%2BDsoMqJzBlHhS0p5kK2xQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+            "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/786cc67958df49a489588afc52c5edbb~tplv-photomode-image.jpeg?dr=9616&x-expires=1796302800&x-signature=2QcfJfjpZm%2BeuGGh2qlBKd1DtIU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+          ]
+        },
+        "imageWidth": 4357,
+        "imageHeight": 2078
+      },
+      {
+        "imageURL": {
+          "urlList": [
+            "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/a41c41a278f04c9eaa912d95641c342d~tplv-photomode-image.jpeg?dr=9616&x-expires=1796302800&x-signature=bEemQ10kcQMQex%2BuLe%2FAaulzhRI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+            "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/a41c41a278f04c9eaa912d95641c342d~tplv-photomode-image.jpeg?dr=9616&x-expires=1796302800&x-signature=7cACbfC8Boym6wJCLyogZE99RdQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+          ]
+        },
+        "imageWidth": 2164,
+        "imageHeight": 2078
+      },
+      {
+        "imageURL": {
+          "urlList": [
+            "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/8b361a4190d54fa5991d6dd03593e7cb~tplv-photomode-image.jpeg?dr=9616&x-expires=1796302800&x-signature=LqwEr1wH82F5re%2BK5DX64wwV%2FSU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+            "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/8b361a4190d54fa5991d6dd03593e7cb~tplv-photomode-image.jpeg?dr=9616&x-expires=1796302800&x-signature=taAy1cRQ0SPwIytxQzkZ5PpTGMo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+          ]
+        },
+        "imageWidth": 2109,
+        "imageHeight": 2078
+      },
+      {
+        "imageURL": {
+          "urlList": [
+            "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/3b3c78fe3f214e7cb4d7b8c3e3e2240f~tplv-photomode-image.jpeg?dr=9616&x-expires=1796302800&x-signature=rAVLcw2PQ6yqkEsCKRxluHncIts%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+            "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/3b3c78fe3f214e7cb4d7b8c3e3e2240f~tplv-photomode-image.jpeg?dr=9616&x-expires=1796302800&x-signature=U4uR88OBPojsL8mCTH80EeaCO%2B4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+          ]
+        },
+        "imageWidth": 2219,
+        "imageHeight": 2078
+      }
+    ],
+    "cover": {
+      "imageURL": {
+        "urlList": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/bc24997d7d4c4703afa1d81bae9c9ce2~tplv-photomode-image.jpeg?dr=9616&x-expires=1796302800&x-signature=IUcwdzmC7Ey1LUj7P1uKVeiZRxg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/bc24997d7d4c4703afa1d81bae9c9ce2~tplv-photomode-image.jpeg?dr=9616&x-expires=1796302800&x-signature=V4IJ%2FF5OMB%2BwmHRaqP4s1c2ABbc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        ]
+      },
+      "imageWidth": 1080,
+      "imageHeight": 2078
+    },
+    "shareCover": {
+      "imageURL": {
+        "urlList": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/bc24997d7d4c4703afa1d81bae9c9ce2~tplv-photomode-image.jpeg?dr=9616&x-expires=1796302800&x-signature=IUcwdzmC7Ey1LUj7P1uKVeiZRxg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/bc24997d7d4c4703afa1d81bae9c9ce2~tplv-photomode-image.jpeg?dr=9616&x-expires=1796302800&x-signature=V4IJ%2FF5OMB%2BwmHRaqP4s1c2ABbc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        ]
+      },
+      "imageWidth": 1080,
+      "imageHeight": 2078
+    },
+    "title": "its getting closer and closer..."
+  },
+  "locationCreated": "RO",
+  "suggestedWords": [
+    "flo75689",
+    "flo",
+    "floating christmas tree",
+    "christmas wishlist slideshow",
+    "christmas",
+    "christmas tiktoks",
+    "funny christmas tiktoks",
+    "it's beginning to look like christmas",
+    "upside down christmas tree",
+    "rocking around christmas tree"
+  ],
+  "contents": [
+    {
+      "desc": "#fyp #slideshow #christmas #flo75689 #imnothinglikeyall",
+      "textExtra": [
+        {
+          "awemeId": "",
+          "start": 0,
+          "end": 4,
+          "hashtagId": "229207",
+          "hashtagName": "fyp",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        },
+        {
+          "awemeId": "",
+          "start": 5,
+          "end": 15,
+          "hashtagId": "26276",
+          "hashtagName": "slideshow",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        },
+        {
+          "awemeId": "",
+          "start": 16,
+          "end": 26,
+          "hashtagId": "3242",
+          "hashtagName": "christmas",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        },
+        {
+          "awemeId": "",
+          "start": 27,
+          "end": 36,
+          "hashtagId": "7398978626118975520",
+          "hashtagName": "flo75689",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        },
+        {
+          "awemeId": "",
+          "start": 37,
+          "end": 55,
+          "hashtagId": "1592875356832774",
+          "hashtagName": "imnothinglikeyall",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        }
+      ]
+    }
+  ],
+  "collected": false,
+  "channelTags": [],
+  "item_control": {
+    "can_repost": true
+  },
+  "IsAigc": false,
+  "AIGCDescription": "",
+  "ShowAIGC": true,
+  "backendSourceEventTracking": "",
+  "CategoryType": 120,
+  "textLanguage": "un",
+  "textTranslatable": false,
+  "titleLanguage": "en",
+  "titleTranslatable": true,
+  "authorStatsV2": {
+    "followerCount": "224000",
+    "followingCount": "227",
+    "heart": "7400000",
+    "heartCount": "7400000",
+    "videoCount": "146",
+    "diggCount": "2974",
+    "friendCount": "0"
+  },
+  "isReviewing": false,
+  "creatorAIComment": {
+    "hasAITopic": false,
+    "categoryList": [],
+    "eligibleVideo": false,
+    "notEligibleReason": 101
+  },
+  "user": "flo75689",
+  "date": "2026-12-01T10:24:14",
+  "post_type": "image"
+}
